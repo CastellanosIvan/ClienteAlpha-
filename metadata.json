@@ -1,0 +1,6 @@
+{
+  "name": "Alpha+",
+  "description": "Aplicación de streaming Alpha+ para películas, series y canales de televisión en vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

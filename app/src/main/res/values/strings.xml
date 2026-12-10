@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Alpha+</string>
+    <string name="tagline">Películas, series y TV en vivo</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_movies">Películas</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_live">TV en Vivo</string>
+    <string name="nav_mylist">Mi Lista</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="login_title">Bienvenido a Alpha+</string>
+    <string name="login_subtitle">Tu entretenimiento en un solo lugar</string>
+    <string name="login_user_label">Usuario o correo</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_register_prompt">¿Tienes un código único? Regístrate</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_subtitle">Ingresa tu código único de acceso</string>
+    <string name="register_name_label">Nombre completo</string>
+    <string name="register_email_label">Correo electrónico</string>
+    <string name="register_password_label">Contraseña</string>
+    <string name="register_code_label">Código único</string>
+    <string name="register_button">Registrarme</string>
+    <string name="register_login_prompt">¿Ya tienes cuenta? Inicia sesión</string>
+</resources>
